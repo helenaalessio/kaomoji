@@ -1,7 +1,7 @@
 # kaomoji para windows
 ## como usar
 
-♡ dê dois cliques em `Kaomojies.exe` para abrir o app sem mostrar o PowerShell.
+♡ dê dois cliques em `Kaomojies.exe` para abrir o app.
 
 ♡ arraste um kaomoji para um campo de texto ou clique nele para copiar.
 
